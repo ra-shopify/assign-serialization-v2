@@ -1,0 +1,11 @@
+{
+  "name": "assign-serializationV2",
+  "tile_heading": "Grille intelligente POS",
+  "tile_subheading": "Extension {{flavor}}",
+  "modal_heading": "Fenêtre modale POS",
+  "welcome": "Bienvenue dans l'extension {{flavor}}",
+  "all_processed": "Tous les numéros de série ont été attribués.",
+  "enter_serial": "Entrez le numéro de série",
+  "add_serial": "Ajouter le numéro de série"
+}
+

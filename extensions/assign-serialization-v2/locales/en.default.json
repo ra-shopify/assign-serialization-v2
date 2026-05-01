@@ -1,0 +1,11 @@
+{
+  "name": "assign-serializationV2",
+  "tile_heading": "POS smart grid",
+  "tile_subheading": "{{flavor}} Extension",
+  "modal_heading": "POS modal",
+  "welcome": "Welcome to the {{flavor}} extension",
+  "all_processed": "All serial numbers have been assigned.",
+  "enter_serial": "Enter serial number",
+  "add_serial": "Add Serial Number"
+}
+
